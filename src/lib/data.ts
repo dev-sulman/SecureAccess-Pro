@@ -16,6 +16,7 @@ import {
   BadgeDollarSign,
   BrainCircuit,
   type LucideIcon,
+  HelpCircle,
 } from 'lucide-react';
 
 export const navLinks = [
@@ -23,6 +24,7 @@ export const navLinks = [
   { href: '#why-us', label: 'Why Us' },
   { href: '#testimonials', label: 'Testimonials' },
   { href: '#pricing', label: 'Pricing' },
+  { href: '#faq', label: 'FAQ' },
   { href: '/security-recommendation', label: 'Security Tool', isPage: true },
 ];
 
@@ -253,5 +255,32 @@ export const testimonials = [
     quote: "I had a very old and tricky lock on my front door that needed rekeying. The locksmith from SecureAccess Pro handled it with expertise and at a very fair price. I'm very impressed with their skill and honesty.",
     name: "Emily W.",
     location: "Suburbs",
+  },
+];
+
+export const faq = [
+  {
+    question: 'How quickly can you get to me in an emergency?',
+    answer: 'We prioritize emergency calls and aim to have a locksmith at your location within 15-45 minutes, depending on your location and traffic conditions.',
+  },
+  {
+    question: 'Are your locksmiths licensed and insured?',
+    answer: 'Yes, all of our locksmiths are fully licensed, bonded, and insured for your peace of mind. They are highly trained and have undergone thorough background checks.',
+  },
+  {
+    question: 'Can you make a key for my car if I\'ve lost all my keys?',
+    answer: 'Absolutely. We can create a new key for most car makes and models, even if you don\'t have the original. We can also program transponder keys and remotes on-site.',
+  },
+  {
+    question: 'What is rekeying and how is it different from changing locks?',
+    answer: 'Rekeying involves changing the internal pins of your existing lock so that the old keys no longer work. It\'s a cost-effective way to secure your property without replacing the entire lock hardware. Changing locks means installing completely new locksets.',
+  },
+  {
+    question: 'Do you offer any warranty on your work?',
+    answer: 'Yes, we stand by the quality of our work. We offer a warranty on all parts and labor to ensure you are completely satisfied with our service.',
+  },
+  {
+    question: 'What payment methods do you accept?',
+    answer: 'We accept various payment methods for your convenience, including major credit cards (Visa, MasterCard, American Express), debit cards, and cash.',
   },
 ];

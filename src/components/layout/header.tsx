@@ -2,14 +2,16 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Lock, Menu, X } from 'lucide-react';
+import { Lock, Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { cn } from '@/lib/utils';
 import { navLinks } from '@/lib/data';
 
 export default function Header() {
   const [isMenuOpen, setMenuOpen] = useState(false);
+
+  const pageLinks = navLinks.filter(link => link.isPage);
+  const anchorLinks = navLinks.filter(link => !link.isPage);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -21,7 +23,16 @@ export default function Header() {
           </span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
-          {navLinks.map((link) => (
+          {anchorLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="transition-colors hover:text-foreground/80 text-foreground/60"
+            >
+              {link.label}
+            </Link>
+          ))}
+           {pageLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
