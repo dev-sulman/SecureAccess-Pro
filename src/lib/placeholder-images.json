@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A modern front door with a smart lock, suggesting security and technology.",
+      "imageUrl": "https://images.unsplash.com/photo-1769275673585-07062cdeb158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBkb29yfGVufDB8fHx8MTc3MDgyNzQ5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern door"
+    },
+    {
+      "id": "residential",
+      "description": "A welcoming residential house front.",
+      "imageUrl": "https://images.unsplash.com/photo-1661869308376-f4ecc422ba9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3VzZSUyMGZyb250fGVufDB8fHx8MTc3MDgyNzQ5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house front"
+    },
+    {
+      "id": "commercial",
+      "description": "The entrance to a modern office building.",
+      "imageUrl": "https://images.unsplash.com/photo-1574958269340-fa927503f3dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjBidWlsZGluZ3xlbnwwfHx8fDE3NzA4MDY5Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office building"
+    },
+    {
+      "id": "automotive",
+      "description": "A person using a remote to unlock their car.",
+      "imageUrl": "https://images.unsplash.com/photo-1646162522882-1513125037c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXIlMjByZW1vdGV8ZW58MHx8fHwxNzcwODI3NDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "car remote"
+    },
+    {
+      "id": "safe",
+      "description": "A person opening a home safe.",
+      "imageUrl": "https://images.unsplash.com/photo-1636408644787-5c0bf9719182?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvcGVuaW5nJTIwc2FmZXxlbnwwfHx8fDE3NzA4Mjc0OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "opening safe"
+    },
+    {
+      "id": "ai-tool",
+      "description": "Abstract image representing artificial intelligence and security.",
+      "imageUrl": "https://images.unsplash.com/photo-1568952433726-3896e3881c65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzcwODIwODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "why-us",
+      "description": "A professional locksmith working on a door lock.",
+      "imageUrl": "https://images.unsplash.com/photo-1584131688247-27fe529d6717?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2Nrc21pdGglMjB3b3JraW5nfGVufDB8fHx8MTc3MDgyNzQ5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "locksmith working"
+    }
+  ]
 }
