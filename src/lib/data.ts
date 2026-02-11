@@ -21,6 +21,7 @@ import {
 export const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#why-us', label: 'Why Us' },
+  { href: '#testimonials', label: 'Testimonials' },
   { href: '#pricing', label: 'Pricing' },
   { href: '/security-recommendation', label: 'Security Tool', isPage: true },
 ];
@@ -39,128 +40,128 @@ export const services: Record<string, Service> = {
   residential: {
     title: 'Residential',
     icon: Home,
-    description: 'Complete locksmith services for your home.',
+    description: 'Complete locksmith services for your home, from emergency lockouts to full security upgrades.',
     details: [
       {
         title: 'Lock Installation & Replacement',
         description:
-          'Deadbolts, knob locks, smart locks, and high-security systems.',
+          'Upgrade your home security with professional installation of deadbolts, knob locks, high-security systems, and modern smart locks.',
       },
       {
         title: 'House Lockout Service',
-        description: '24/7 emergency, non-destructive unlocking.',
+        description: 'Fast, 24/7 emergency lockout services. We use non-destructive techniques to get you back inside without damage.',
       },
       {
         title: 'Rekeying Services',
         description:
-          'A cost-effective way to secure your property without replacing locks.',
+          'A cost-effective solution to secure your property. We can rekey your existing locks so old keys no longer work, perfect for new homes.',
       },
       {
         title: 'Lock Repair',
         description:
-          'Fixing broken mechanisms, jammed locks, and worn-out cylinders.',
+          'We can fix most lock problems, including broken mechanisms, jammed locks, and worn-out cylinders, saving you the cost of a full replacement.',
       },
       {
         title: 'Security Upgrades',
         description:
-          'Smart home integration, digital keypads, and biometric locks.',
+          'Enhance your home\'s protection with the latest technology, including smart home integration, digital keypads, and biometric locks.',
       },
     ],
   },
   commercial: {
     title: 'Commercial',
     icon: Building2,
-    description: 'Advanced security for your business.',
+    description: 'Advanced, reliable, and scalable security solutions for your business.',
     details: [
       {
         title: 'Office & Business Lock Installation',
-        description: 'High-security commercial locks, mortise locks, and heavy-duty deadbolts.',
+        description: 'We install high-security commercial-grade locks, including mortise locks, electronic keypads, and heavy-duty deadbolts to protect your assets.',
       },
       {
         title: 'Master Key Systems',
         description:
-          'Custom-tiered access control with a single master key.',
+          'Simplify your key management with a custom-tiered master key system, giving you access control across your entire facility with a single key.',
       },
       {
         title: 'Access Control Systems',
         description:
-          'RFID, biometric, and PIN-based systems for modern businesses.',
+          'Modernize your business security with state-of-the-art access control, including keycard, RFID, biometric, and PIN-based systems.',
       },
       {
         title: 'Panic Bar / Exit Device Installation',
-        description: 'Fire-compliant emergency exit solutions.',
+        description: 'Ensure your building is safe and up to code with professional installation of fire-compliant panic bars and emergency exit devices.',
       },
        {
         title: 'Security Audits',
         description:
-          'Vulnerability assessment and recommendations for security upgrades.',
+          'Our experts provide comprehensive security audits to identify vulnerabilities and offer tailored recommendations for security upgrades.',
       },
     ],
   },
   automotive: {
     title: 'Automotive',
     icon: Car,
-    description: 'Fast and reliable car locksmith services.',
+    description: 'Fast, damage-free, and reliable car locksmith services to get you back on the road.',
     details: [
       {
         title: 'Car Lockout Service',
-        description: 'Emergency vehicle unlocking, guaranteed damage-free.',
+        description: 'Locked out of your vehicle? Our emergency team provides rapid, damage-free unlocking services for all makes and models, 24/7.',
       },
       {
         title: 'Car Key Replacement',
-        description: 'Lost key replacement, duplication, and remote key fobs.',
+        description: 'We can create new keys on the spot, including standard keys, laser-cut keys, and key fobs for a fraction of the dealer cost.',
       },
       {
         title: 'Key Programming',
-        description: 'Transponder key programming and smart key configuration.',
+        description: 'Our technicians can program or reprogram transponder keys, keyless entry remotes, and smart keys for most vehicles.',
       },
       {
         title: 'Ignition Repair & Replacement',
-        description: 'Ignition cylinder repair and broken key extraction.',
+        description: 'Having ignition trouble? We can repair or replace faulty ignition cylinders and extract broken keys safely.',
       },
     ],
   },
   safes: {
     title: 'Safe & Security',
     icon: Vault,
-    description: 'Protect your valuables with our expert safe services.',
+    description: 'Protect your most valuable assets with our expert safe, vault, and security services.',
     details: [
       {
         title: 'Safe Opening',
         description:
-          'Unlocking locked safes, combination and digital resets.',
+          'If you\'ve forgotten your combination or lost your key, our specialists can open your safe using advanced, non-destructive techniques.',
       },
       {
         title: 'Safe Installation',
         description:
-          'Installation of home, office, fireproof, wall, and floor safes.',
+          'We provide professional and discreet installation for all types of safes, including home, office, fireproof, wall, and floor safes.',
       },
       {
         title: 'Safe Repair',
-        description: 'Repairing lock mechanisms, digital keypads, and batteries.',
+        description: 'Our team can repair all types of safe issues, including malfunctioning lock mechanisms, damaged digital keypads, and battery replacements.',
       },
     ],
   },
   emergency: {
     title: 'Emergency 24/7',
     icon: Clock,
-    description: 'Ready to help you anytime, anywhere.',
+    description: 'Day or night, rain or shine, our emergency team is on standby to help you.',
     details: [
       {
         title: 'Home, Office & Car Lockout',
-        description: 'Immediate response for all types of lockouts.',
+        description: 'Our top priority is getting you back inside safely and quickly. We offer immediate response for all types of emergency lockouts.',
       },
       {
         title: 'Broken Key Extraction',
-        description: 'Safely remove broken keys from any lock or ignition.',
+        description: 'We can safely extract broken keys from any lock or ignition without causing further damage to the mechanism.',
       },
       {
         title: 'Burglary Damage Repair',
-        description: 'Rapid repair and security reinforcement after a break-in.',
+        description: 'After a break-in, securing your property is crucial. We provide rapid repair of damaged locks and doors to restore your security.',
       },
       {
         title: 'Immediate Lock Replacement',
-        description: 'On-the-spot lock replacement for urgent security needs.',
+        description: 'For compromised or broken locks, we offer on-the-spot lock replacement to ensure your property is secure without delay.',
       },
     ],
   },
@@ -194,40 +195,63 @@ export const whyChooseUs = [
   {
     icon: Award,
     title: 'Licensed & Certified',
-    description: 'Our technicians are fully licensed, bonded, and insured for your peace of mind.',
+    description: 'Our team consists of highly trained and certified professionals. We are fully licensed, bonded, and insured, ensuring you receive trustworthy and expert service.',
   },
   {
     icon: Clock,
     title: '24/7 Emergency Support',
-    description: 'We are available around the clock to assist you with any emergency.',
+    description: 'Security issues can arise at any time. We offer 24/7 emergency support, ready to assist you day or night, weekends, and holidays.',
   },
   {
     icon: Timer,
     title: 'Fast Response Time',
-    description: 'We pride ourselves on our quick response, typically arriving in 15-45 minutes.',
+    description: 'When you\'re locked out or need urgent service, time is critical. We guarantee a rapid response, with mobile locksmiths arriving in 15-45 minutes.',
   },
   {
     icon: BadgeDollarSign,
-    title: 'Affordable Pricing',
-    description: 'Transparent and competitive pricing with no hidden fees.',
+    title: 'Affordable & Transparent Pricing',
+    description: 'We believe in honest, upfront communication. You\'ll receive a clear and competitive quote before work begins, with no hidden fees.',
   },
   {
     icon: BrainCircuit,
     title: 'Advanced Solutions',
-    description: 'From smart locks to complex master key systems, we use the latest technology.',
+    description: 'We stay at the forefront of security tech, from installing smart locks and biometric systems to designing complex master key solutions.',
   },
   {
     icon: ShieldCheck,
     title: 'Damage-Free Unlocking',
-    description: 'Our experts use techniques that ensure your property remains undamaged.',
+    description: 'Our skilled locksmiths use specialized tools and proven techniques to gain entry without damaging your locks, doors, or vehicle.',
   },
 ];
 
 export const pricing = [
-    { service: 'Home Lockout', range: '$50 – $150' },
-    { service: 'Lock Installation', range: '$80 – $250' },
-    { service: 'Rekeying', range: '$20 – $50 per lock' },
+    { service: 'Standard Service Call Fee', range: '$30 – $80' },
+    { service: 'Emergency Home/Office Lockout', range: '$80 – $200' },
+    { service: 'Residential Lock Rekeying', range: '$25 – $60 per lock' },
+    { service: 'Residential Lock Installation/Change', range: '$90 – $300+' },
+    { service: 'Commercial Lock Rekeying', range: '$35 – $75 per lock' },
+    { service: 'Master Key System Setup', range: '$200 – $800+' },
     { service: 'Car Lockout', range: '$70 – $200' },
-    { service: 'Key Programming', range: '$100 – $300' },
-    { service: 'Safe Opening', range: '$150 – $500' },
+    { service: 'Car Key Replacement (Standard)', range: '$90 – $200' },
+    { service: 'Car Key Programming (Transponder)', range: '$100 – $400+' },
+    { service: 'Ignition Repair/Replacement', range: '$150 – $500+' },
+    { service: 'Safe Opening', range: '$150 – $500+' },
+];
+
+export const testimonials = [
+  {
+    quote: "Incredibly fast and professional service. I was locked out of my car at midnight, and they arrived in 20 minutes. The technician was friendly and got me back on the road in no time. Highly recommend!",
+    name: "Sarah J.",
+    location: "Downtown",
+  },
+  {
+    quote: "We needed to upgrade the security for our new office. SecureAccess Pro provided a comprehensive consultation and installed a master key system and access control. The process was seamless and the team was a pleasure to work with.",
+    name: "Michael R.",
+    location: "Business District",
+  },
+  {
+    quote: "I had a very old and tricky lock on my front door that needed rekeying. The locksmith from SecureAccess Pro handled it with expertise and at a very fair price. I'm very impressed with their skill and honesty.",
+    name: "Emily W.",
+    location: "Suburbs",
+  },
 ];
